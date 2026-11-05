@@ -18,6 +18,13 @@
 &lt;td>Contributed&lt;/td>
 &lt;/tr>
 &lt;tr>
+&lt;td>2026-12&lt;/td>
+&lt;td>&lt;strong>
+&lt;/strong>&lt;/td>
+&lt;td>Paderborn, Germany&lt;/td>
+&lt;td>Invited&lt;/td>
+&lt;/tr>
+&lt;tr>
 &lt;td>2026-11&lt;/td>
 &lt;td>&lt;strong>
 &lt;/strong>&lt;/td>
@@ -129,6 +136,10 @@
 &lt;li>
 &lt;time datetime="2027-01">2027-01&lt;/time>
 &lt;span class="paper-presentation-event">4th Colloquium GdR TeQ&lt;/span>
+&lt;/li>
+&lt;li>
+&lt;time datetime="2026-12">2026-12&lt;/time>
+&lt;span class="paper-presentation-event">Quantum Complexity beyond Zero Energy Workshop&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-11">2026-11&lt;/time>
