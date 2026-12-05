@@ -4,23 +4,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-08">2026-08&lt;/time>
-&lt;span class="paper-presentation-event">QCrypt 2026&lt;/span>
+&lt;span class="paper-presentation-event">QCrypt 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-10">2025-10&lt;/time>
-&lt;span class="paper-presentation-event">YQIS25&lt;/span>
+&lt;span class="paper-presentation-event">YQIS25 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -31,23 +36,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-07">2025-07&lt;/time>
-&lt;span class="paper-presentation-event">IWOTA 2025&lt;/span>
+&lt;span class="paper-presentation-event">IWOTA 2025 &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-06">2025-06&lt;/time>
-&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop&lt;/span>
+&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item><item><title>Quantitative quantum soundness for compiled nonlocal games and the sequential NPA hierarchy for completely positive maps</title><link>https://xiangling-xu.github.io/conference/compiled-soundness/</link><pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/conference/compiled-soundness/</guid><description>&lt;div class="talk-multi-venues">

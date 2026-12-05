@@ -4,7 +4,8 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item></channel></rss>

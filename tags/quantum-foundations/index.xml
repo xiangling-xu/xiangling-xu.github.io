@@ -4,7 +4,8 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item><item><title>Quantum inflation and source-transfer hierarchies are complete for tree networks</title><link>https://xiangling-xu.github.io/publication/xu-2026-quantumtreenetworkscomplete/</link><pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/xu-2026-quantumtreenetworkscomplete/</guid><description/></item><item><title>Beyond qubits: fermionic nonlocality in distributed quantum computing</title><link>https://xiangling-xu.github.io/conference/fermionic-nonlocality/</link><pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/conference/fermionic-nonlocality/</guid><description>&lt;div class="talk-multi-venues">
@@ -51,11 +52,13 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-08-18">2026-08&lt;/time>
-&lt;span class="paper-presentation-event">International Symposium on Mathematical Theory of Networks and Systems (MTNS 2026) &lt;span class="paper-presentation-speaker">(by Fatemeh Moradi Kalarde)&lt;/span>&lt;/span>
+&lt;span class="paper-presentation-event">International Symposium on Mathematical Theory of Networks and Systems (MTNS 2026) &lt;span class="paper-presentation-speaker">(invited, by Fatemeh Moradi Kalarde)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -66,11 +69,13 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2024-09">2024-09&lt;/time>
-&lt;span class="paper-presentation-event">CausalWorlds 2024&lt;/span>
+&lt;span class="paper-presentation-event">CausalWorlds 2024 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2023-11">2023-11&lt;/time>
-&lt;span class="paper-presentation-event">Defi EQIP Workshop&lt;/span>
+&lt;span class="paper-presentation-event">Defi EQIP Workshop &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -81,23 +86,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-08">2026-08&lt;/time>
-&lt;span class="paper-presentation-event">QCrypt 2026&lt;/span>
+&lt;span class="paper-presentation-event">QCrypt 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-10">2025-10&lt;/time>
-&lt;span class="paper-presentation-event">YQIS25&lt;/span>
+&lt;span class="paper-presentation-event">YQIS25 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -108,23 +118,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-07">2025-07&lt;/time>
-&lt;span class="paper-presentation-event">IWOTA 2025&lt;/span>
+&lt;span class="paper-presentation-event">IWOTA 2025 &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-06">2025-06&lt;/time>
-&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop&lt;/span>
+&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item><item><title>Quantitative quantum soundness for compiled nonlocal games and the sequential NPA hierarchy for completely positive maps</title><link>https://xiangling-xu.github.io/conference/compiled-soundness/</link><pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/conference/compiled-soundness/</guid><description>&lt;div class="talk-multi-venues">

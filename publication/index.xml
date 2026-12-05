@@ -4,7 +4,8 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item><item><title>Quantum inflation and source-transfer hierarchies are complete for tree networks</title><link>https://xiangling-xu.github.io/publication/xu-2026-quantumtreenetworkscomplete/</link><pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/xu-2026-quantumtreenetworkscomplete/</guid><description/></item><item><title>Fermions are fundamentally more nonlocal than Bosons</title><link>https://xiangling-xu.github.io/publication/kalarde-2026-fermionsfundamentallynonlocalbosons/</link><pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/kalarde-2026-fermionsfundamentallynonlocalbosons/</guid><description>
@@ -13,11 +14,13 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-08-18">2026-08&lt;/time>
-&lt;span class="paper-presentation-event">International Symposium on Mathematical Theory of Networks and Systems (MTNS 2026) &lt;span class="paper-presentation-speaker">(by Fatemeh Moradi Kalarde)&lt;/span>&lt;/span>
+&lt;span class="paper-presentation-event">International Symposium on Mathematical Theory of Networks and Systems (MTNS 2026) &lt;span class="paper-presentation-speaker">(invited, by Fatemeh Moradi Kalarde)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -28,23 +31,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2027-02">2027-02&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2027&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2027 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2027-01">2027-01&lt;/time>
-&lt;span class="paper-presentation-event">4th Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">4th Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-12">2026-12&lt;/time>
-&lt;span class="paper-presentation-event">Quantum Complexity beyond Zero Energy Workshop&lt;/span>
+&lt;span class="paper-presentation-event">Quantum Complexity beyond Zero Energy Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-11">2026-11&lt;/time>
-&lt;span class="paper-presentation-event">Journées Informatique Quantique (JIQ)&lt;/span>
+&lt;span class="paper-presentation-event">Journées Informatique Quantique (JIQ) &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(by Marc-Olivier Renou)&lt;/span>&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited, by Marc-Olivier Renou)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -55,11 +63,13 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2024-09">2024-09&lt;/time>
-&lt;span class="paper-presentation-event">CausalWorlds 2024&lt;/span>
+&lt;span class="paper-presentation-event">CausalWorlds 2024 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2023-11">2023-11&lt;/time>
-&lt;span class="paper-presentation-event">Defi EQIP Workshop&lt;/span>
+&lt;span class="paper-presentation-event">Defi EQIP Workshop &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -70,23 +80,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-08">2026-08&lt;/time>
-&lt;span class="paper-presentation-event">QCrypt 2026&lt;/span>
+&lt;span class="paper-presentation-event">QCrypt 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-10">2025-10&lt;/time>
-&lt;span class="paper-presentation-event">YQIS25&lt;/span>
+&lt;span class="paper-presentation-event">YQIS25 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;p class="paper-poster-note">
@@ -97,23 +112,28 @@
 &lt;ul class="paper-presentation-list">
 &lt;li>
 &lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26)&lt;/span>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026&lt;/span>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ&lt;/span>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-07">2025-07&lt;/time>
-&lt;span class="paper-presentation-event">IWOTA 2025&lt;/span>
+&lt;span class="paper-presentation-event">IWOTA 2025 &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;li>
 &lt;time datetime="2025-06">2025-06&lt;/time>
-&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop&lt;/span>
+&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
 &lt;/li>
 &lt;/ul>
 &lt;/section></description></item><item><title>On the kinematic morphology around haloes</title><link>https://xiangling-xu.github.io/publication/luo-2023-kinematic/</link><pubDate>Fri, 15 Sep 2023 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/luo-2023-kinematic/</guid><description/></item><item><title>Quantum Nonlocality in Bilocal Networks: An Operator Algebraic Perspective</title><link>https://xiangling-xu.github.io/publication/xu-2023-quantum/</link><pubDate>Fri, 15 Sep 2023 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/xu-2023-quantum/</guid><description/></item></channel></rss>
