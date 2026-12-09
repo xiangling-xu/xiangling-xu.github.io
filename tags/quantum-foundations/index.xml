@@ -1,4 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Quantum Foundations | Xiangling Xu 许湘灵</title><link>https://xiangling-xu.github.io/tags/quantum-foundations/</link><atom:link href="https://xiangling-xu.github.io/tags/quantum-foundations/index.xml" rel="self" type="application/rss+xml"/><description>Quantum Foundations</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 02 Oct 2026 00:00:00 +0000</lastBuildDate><image><url>https://xiangling-xu.github.io/media/sharing.png</url><title>Quantum Foundations</title><link>https://xiangling-xu.github.io/tags/quantum-foundations/</link></image><item><title>An operational characterization of finite-dimensional quantum theory</title><link>https://xiangling-xu.github.io/publication/dmello-2026-operationalcharacterizationfinitedimensionalquantum/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/dmello-2026-operationalcharacterizationfinitedimensionalquantum/</guid><description>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Quantum Foundations | Xiangling Xu 许湘灵</title><link>https://xiangling-xu.github.io/tags/quantum-foundations/</link><atom:link href="https://xiangling-xu.github.io/tags/quantum-foundations/index.xml" rel="self" type="application/rss+xml"/><description>Quantum Foundations</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://xiangling-xu.github.io/media/sharing.png</url><title>Quantum Foundations</title><link>https://xiangling-xu.github.io/tags/quantum-foundations/</link></image><item><title>Quantitative Quantum Soundness for Bipartite Compiled Bell Games via the Sequential NPA Hierarchy</title><link>https://xiangling-xu.github.io/publication/klep-2025-quantitativequantumsoundnessbipartite/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/klep-2025-quantitativequantumsoundnessbipartite/</guid><description>
+&lt;section id="conference-presentations" class="paper-presentations" aria-labelledby="paper-presentations-heading">
+&lt;h2 id="paper-presentations-heading">Talks&lt;/h2>
+&lt;ul class="paper-presentation-list">
+&lt;li>
+&lt;time datetime="2026-06">2026-06&lt;/time>
+&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
+&lt;/li>
+&lt;li>
+&lt;time datetime="2026-01">2026-01&lt;/time>
+&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
+&lt;/li>
+&lt;li>
+&lt;time datetime="2025-11">2025-11&lt;/time>
+&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
+&lt;/span>
+&lt;/li>
+&lt;li>
+&lt;time datetime="2025-07">2025-07&lt;/time>
+&lt;span class="paper-presentation-event">IWOTA 2025 &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
+&lt;/li>
+&lt;li>
+&lt;time datetime="2025-06">2025-06&lt;/time>
+&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
+&lt;/span>
+&lt;/li>
+&lt;/ul>
+&lt;/section></description></item><item><title>An operational characterization of finite-dimensional quantum theory</title><link>https://xiangling-xu.github.io/publication/dmello-2026-operationalcharacterizationfinitedimensionalquantum/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/dmello-2026-operationalcharacterizationfinitedimensionalquantum/</guid><description>
 &lt;section id="conference-presentations" class="paper-presentations" aria-labelledby="paper-presentations-heading">
 &lt;h2 id="paper-presentations-heading">Talks&lt;/h2>
 &lt;ul class="paper-presentation-list">
@@ -112,37 +142,7 @@
 &lt;/ul>
 &lt;p class="paper-poster-note">
 &lt;span class="publication-conference-venue">Poster at CQCC &amp;amp; GQSF 2026&lt;/span>&lt;/p>
-&lt;/section></description></item><item><title>Quantitative Tsirelson's Theorems via Approximate Schur's Lemma and Probabilistic Stampfli's Theorems</title><link>https://xiangling-xu.github.io/publication/xu-2025-quantitativetsirelsonstheoremsapproximate/</link><pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/xu-2025-quantitativetsirelsonstheoremsapproximate/</guid><description/></item><item><title>Quantitative Quantum Soundness for Bipartite Compiled Bell Games via the Sequential NPA Hierarchy</title><link>https://xiangling-xu.github.io/publication/klep-2025-quantitativequantumsoundnessbipartite/</link><pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/klep-2025-quantitativequantumsoundnessbipartite/</guid><description>
-&lt;section id="conference-presentations" class="paper-presentations" aria-labelledby="paper-presentations-heading">
-&lt;h2 id="paper-presentations-heading">Talks&lt;/h2>
-&lt;ul class="paper-presentation-list">
-&lt;li>
-&lt;time datetime="2026-06">2026-06&lt;/time>
-&lt;span class="paper-presentation-event">SIAM Conference on Optimization (OP26) &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
-&lt;/span>
-&lt;/li>
-&lt;li>
-&lt;time datetime="2026-01">2026-01&lt;/time>
-&lt;span class="paper-presentation-event">QIP 2026 &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
-&lt;/span>
-&lt;/li>
-&lt;li>
-&lt;time datetime="2025-11">2025-11&lt;/time>
-&lt;span class="paper-presentation-event">3rd Colloquium GdR TeQ &lt;span class="paper-presentation-speaker">(contributed)&lt;/span>
-&lt;/span>
-&lt;/li>
-&lt;li>
-&lt;time datetime="2025-07">2025-07&lt;/time>
-&lt;span class="paper-presentation-event">IWOTA 2025 &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
-&lt;/span>
-&lt;/li>
-&lt;li>
-&lt;time datetime="2025-06">2025-06&lt;/time>
-&lt;span class="paper-presentation-event">IQC–PCQT–Quantum Saclay Workshop &lt;span class="paper-presentation-speaker">(invited)&lt;/span>
-&lt;/span>
-&lt;/li>
-&lt;/ul>
-&lt;/section></description></item><item><title>Quantitative quantum soundness for compiled nonlocal games and the sequential NPA hierarchy for completely positive maps</title><link>https://xiangling-xu.github.io/conference/compiled-soundness/</link><pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/conference/compiled-soundness/</guid><description>&lt;div class="talk-multi-venues">
+&lt;/section></description></item><item><title>Quantitative Tsirelson's Theorems via Approximate Schur's Lemma and Probabilistic Stampfli's Theorems</title><link>https://xiangling-xu.github.io/publication/xu-2025-quantitativetsirelsonstheoremsapproximate/</link><pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/publication/xu-2025-quantitativetsirelsonstheoremsapproximate/</guid><description/></item><item><title>Quantitative quantum soundness for compiled nonlocal games and the sequential NPA hierarchy for completely positive maps</title><link>https://xiangling-xu.github.io/conference/compiled-soundness/</link><pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate><guid>https://xiangling-xu.github.io/conference/compiled-soundness/</guid><description>&lt;div class="talk-multi-venues">
 &lt;p class="text-sm text-gray-500 dark:text-gray-400">
 These presentations cover the bipartite and multipartite results. The compiled-games slides introduce the cryptographic setting for a quantum-information audience; the sequential-NPA slides focus on the hierarchy and optimization methods.
 &lt;/p>
